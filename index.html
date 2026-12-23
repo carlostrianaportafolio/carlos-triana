@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>carlostvdiseño | Diseño gráfico y comunicación visual</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Manrope:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="dark" id="inicio">
+    <header class="wrap nav">
+      <a class="logo" href="#inicio"><b>carlostv</b>diseño</a>
+      <nav aria-label="Principal">
+        <a href="#bio">Bio</a>
+        <a class="ext" href="https://www.behance.net/carlostrianav" target="_blank" rel="noopener">Proyectos</a>
+        <a href="#experiencia">Experiencia</a>
+        <a class="btn ext" href="#contacto">Hablemos</a>
+      </nav>
+    </header>
+    <section class="wrap hero">
+      <div class="meta caps"><span class="dot">Diseño gráfico &amp; comunicación visual</span><span>Bogotá, CO · Para el mundo</span></div>
+      <div class="hero-grid">
+        <div>
+          <h1>Ideas que<br>toman <em>forma.</em></h1>
+          <p>Una mirada estratégica. Un lenguaje propio.<br>Diseño para conectar marcas con personas.</p>
+          <a class="btn solid ext" href="#proyectos">Explorar proyectos</a>
+        </div>
+        <div class="orb">
+          <canvas id="esfera" aria-hidden="true"></canvas>
+          <a class="circle ext" href="#proyectos" aria-label="Ir a proyectos"></a>
+        </div>
+      </div>
+      <a class="scroll caps" href="#bio">↓&ensp; Desliza para explorar</a>
+    </section>
+  </div>
+
+  <main>
+    <section class="light" id="bio">
+      <div class="wrap">
+        <p class="label caps">01 / Bio</p>
+        <div class="cols">
+          <h2>Detrás de cada pieza,<br>hay una <em>idea.</em></h2>
+          <div>
+            <p class="lead">Soy Carlos. Transformo ideas en un lenguaje visual claro, con carácter y propósito.</p>
+            <p>Combino estrategia, creatividad y atención al detalle para dar a cada marca una forma propia.</p>
+            <a class="line" href="#experiencia">Conoce mi enfoque <span>↓</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dark" id="proyectos">
+      <div class="wrap">
+        <p class="label caps">02 / Proyectos</p>
+        <h2>El trabajo habla<br>por <em>sí mismo.</em></h2>
+        <p>Identidades, piezas y universos visuales.<br>Explora el portafolio completo en Behance.</p>
+        <a class="btn ext" href="https://www.behance.net/carlostrianav" target="_blank" rel="noopener">Ver proyectos en Behance</a>
+      </div>
+    </section>
+
+    <section class="light" id="experiencia">
+      <div class="wrap">
+        <p class="label caps">03 / Experiencia</p>
+        <div class="cols">
+          <div>
+            <h2 class="small">Una trayectoria.<br>Muchas <em>perspectivas.</em></h2>
+            <p>Creatividad, aprendizaje y adaptación<br>a cada reto de comunicación.</p>
+          </div>
+          <div class="accordion">
+            <details name="exp" open>
+              <summary>Enfoque profesional</summary>
+              <p>Diseño gráfico, comunicación visual y publicidad. Una práctica orientada a entender cada necesidad y darle una respuesta visual clara.</p>
+            </details>
+            <details name="exp">
+              <summary>Identidad y lenguaje visual</summary>
+              <p>Construcción de identidades coherentes: logotipo, color, tipografía y sus aplicaciones.</p>
+            </details>
+            <details name="exp">
+              <summary>Comunicación y publicidad</summary>
+              <p>Piezas y campañas que comunican un mensaje claro en medios digitales e impresos.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dark" id="contacto">
+      <div class="wrap">
+        <p class="label caps">04 / Contacto</p>
+        <div class="row">
+          <h2 class="big">¿Creamos algo<br><em>juntos?</em></h2>
+          <a class="circle large ext" href="https://www.behance.net/carlostrianav" target="_blank" rel="noopener" aria-label="Abrir Behance"></a>
+        </div>
+        <div class="row">
+          <p>Para proyectos, colaboraciones<br>y nuevas oportunidades.</p>
+          <div class="links">
+            <a class="line ext" href="https://www.behance.net/carlostrianav" target="_blank" rel="noopener">Behance</a>
+            <a class="line ext" href="https://www.behance.net/carlostrianav" target="_blank" rel="noopener">Hablemos en Behance</a>
+          </div>
+        </div>
+        <footer class="row caps">
+          <span>© <span id="year">2026</span> carlostvdiseño</span>
+          <a class="ext" href="#inicio">Volver arriba</a>
+        </footer>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
